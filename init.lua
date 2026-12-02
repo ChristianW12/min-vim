@@ -1,3 +1,4 @@
+vim.loader.enable()
 
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
@@ -5,7 +6,6 @@ vim.g.maplocalleader = " "
 -- setting c compiler for windows 
 if vim.fn.has("win32") == 1 then
     vim.env.CC = "gcc"
-    vim.loader.enable()
 end
 
 vim.pack.add({
@@ -39,6 +39,7 @@ vim.pack.add({
     "https://github.com/hat0uma/csvview.nvim",
     "https://github.com/goolord/alpha-nvim",
     "https://github.com/stevearc/quicker.nvim",
+    "https://github.com/nvim-lualine/lualine.nvim",
 
     -- AI
     "https://github.com/github/copilot.vim",
@@ -78,7 +79,6 @@ vim.pack.add({
     "https://github.com/navarasu/onedark.nvim",
     "https://github.com/mofiqul/vscode.nvim",
     "https://github.com/bluz71/vim-moonfly-colors",
-    "https://github.com/jtprogru/pack-ui.nvim",
 })
 
 require("config.options")
