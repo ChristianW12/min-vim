@@ -169,8 +169,8 @@ vim.g.netrw_winsize = 25  -- Window width for Lexplore (25%)
 -- Windows terminal / shell configuration
 if vim.fn.has("win32") == 1 then
     local powershell_options = {
-        shell = vim.fn.executable("pwsh") == 1 and "pwsh" or "powershell",
-        shellcmdflag = "-NoLogo -NoProfile -ExecutionPolicy RemoteSigned -Command [Console]::InputEncoding=[Console]::OutputEncoding=[System.Text.Encoding]::UTF8;",
+        shell = "pwsh",
+        shellcmdflag = "-NoLogo -ExecutionPolicy RemoteSigned -Command [Console]::InputEncoding=[Console]::OutputEncoding=[System.Text.Encoding]::UTF8;",
         shellredir = "-RedirectStandardOutput %s -NoNewWindow -Wait",
         shellpipe = "2>&1 | Out-File -Encoding UTF8 %s",
         shellquote = "",
