@@ -27,12 +27,30 @@ end, { desc = "Copy current colorscheme name to clipboard" })
 -- Explorer 
 -- =========================
 map("n", "<leader>e", function()
-    vim.cmd("Neotree toggle filesystem reveal left")
+    require("neo-tree.command").execute({
+        toggle = true,
+        source = "filesystem",
+        position = "left",
+        dir = vim.fn.getcwd(),
+    })
 end, { desc = "Toggle Explorer", silent = true })
 
-map("n", "<leader>fe", "<cmd>Neotree focus filesystem left<CR>", { desc = "Focus Explorer", silent = true, })
+map("n", "<leader>fe", function()
+    require("neo-tree.command").execute({
+        action = "focus",
+        source = "filesystem",
+        position = "left",
+        dir = vim.fn.getcwd(),
+    })
+end, { desc = "Focus Explorer", silent = true })
 
-map("n", "<leader>E", "<cmd>Neotree filesystem reveal float<CR>", { desc = "Floating Explorer", silent = true, })
+map("n", "<leader>E", function()
+    require("neo-tree.command").execute({
+        source = "filesystem",
+        position = "float",
+        dir = vim.fn.getcwd(),
+    })
+end, { desc = "Floating Explorer", silent = true })
 
 -- =========================
 -- Telescope keymaps (formerly in lazy keys={})
