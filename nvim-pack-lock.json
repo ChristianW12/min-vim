@@ -17,7 +17,7 @@
       "src": "https://github.com/saghen/blink.lib"
     },
     "conform.nvim": {
-      "rev": "a4938f667f36de219b97becb363c6d2296150ef2",
+      "rev": "d016443b1275c990cb7b278777e1129ee403191f",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "copilot.vim": {
@@ -65,7 +65,7 @@
       "src": "https://github.com/freeo/md-table.nvim"
     },
     "mini.nvim": {
-      "rev": "76b6d4f51eaa6c0ff9c6ca3e4495076f2cf98316",
+      "rev": "074335cd1d1877d67b4458c3b6a149bb606bfe75",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "neo-tree.nvim": {
@@ -87,10 +87,6 @@
     "neovim-project": {
       "rev": "f4e9b3392dc46b6e615b629a40ea4fa47cc2a203",
       "src": "https://github.com/coffebar/neovim-project"
-    },
-    "neovim-session-manager": {
-      "rev": "89d253a6c68af60b49570044591d5b8701866601",
-      "src": "https://github.com/Shatur/neovim-session-manager"
     },
     "nui.nvim": {
       "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
@@ -121,7 +117,7 @@
       "src": "https://github.com/mfussenegger/nvim-jdtls"
     },
     "nvim-lint": {
-      "rev": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
+      "rev": "232133d6aac0863e839abd81260c37da4c03f051",
       "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-nio": {
@@ -133,7 +129,7 @@
       "src": "https://github.com/kylechui/nvim-surround"
     },
     "nvim-treesitter": {
-      "rev": "a7250f678e38943f12cd72c6d962ad564626c0aa",
+      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
@@ -141,11 +137,11 @@
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects"
     },
     "nvim-ts-autotag": {
-      "rev": "d7220b55e16ed3c04e88086256def5d282429493",
+      "rev": "dbecc3dacf47cfb6a68c444fc2243034986a61ee",
       "src": "https://github.com/windwp/nvim-ts-autotag"
     },
     "nvim-web-devicons": {
-      "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
+      "rev": "f7a6f1276208888ccea56ffb0f28cf4262b6b3ba",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "obsidian.nvim": {
@@ -153,11 +149,11 @@
       "src": "https://github.com/epwalsh/obsidian.nvim"
     },
     "omni.nvim": {
-      "rev": "1419a20aaffb204c13b2720cf65af7454183debf",
+      "rev": "6c51ef6d89c523e042fdc192414b4707e360a4d9",
       "src": "https://github.com/harshrajsachan/omni.nvim"
     },
     "onedark.nvim": {
-      "rev": "eefd080002ca7371562322ac0b5387afab39f0ef",
+      "rev": "d2f3498662c69e5853a0a628160a979eba0b3d56",
       "src": "https://github.com/navarasu/onedark.nvim"
     },
     "outline.nvim": {
