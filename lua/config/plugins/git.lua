@@ -22,7 +22,7 @@ require("gitsigns").setup({
     current_line_blame_opts = {
         virt_text = true,
         virt_text_pos = "eol",
-        delay = 0,
+        delay = 500,
         ignore_whitespace = false,
     },
     on_attach = function(bufnr)

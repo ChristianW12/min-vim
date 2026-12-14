@@ -70,10 +70,10 @@ require("mini.move").setup({
 })
 
 require("mini.indentscope").setup({
-    draw = {
-        delay = 0,
-        animation = require("mini.indentscope").gen_animation.none(),
-    },
+    -- draw = {
+    --     delay = 0,
+    --     animation = require("mini.indentscope").gen_animation.none(),
+    -- },
 })
 
 require("mini.jump2d").setup({})
