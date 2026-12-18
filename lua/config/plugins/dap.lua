@@ -32,29 +32,3 @@ vim.keymap.set("n", "<leader>do", function() get_dap().step_out() end, { desc = 
 vim.keymap.set("n", "<leader>dr", function()
     get_dap().repl.open()
 end, { desc = "DAP: Open REPL" })
-
-local neotest_initialized = false
-local function get_neotest()
-    local neotest = require("neotest")
-    if not neotest_initialized then
-        neotest.setup({
-            adapters = {
-                require("neotest-vitest"),
-                require("neotest-java"),
-            },
-        })
-        neotest_initialized = true
-    end
-    return neotest
-end
-
-vim.keymap.set("n", "<leader>tt", function()
-    get_neotest().run.run()
-end, { desc = "Test: Run nearest test" })
-vim.keymap.set("n", "<leader>tf", function()
-    get_neotest().run.run(vim.fn.expand("%"))
-end, { desc = "Test: Run file" })
-vim.keymap.set("n", "<leader>ts", function()
-    get_neotest().summary.toggle()
-    vim.notify("Test Summary: Toggled", vim.log.levels.INFO)
-end, { desc = "Test: Toggle summary" })

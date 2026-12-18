@@ -1,9 +1,5 @@
 {
   "plugins": {
-    "FixCursorHold.nvim": {
-      "rev": "1900f89dc17c603eec29960f57c00bd9ae696495",
-      "src": "https://github.com/antoinemadec/FixCursorHold.nvim"
-    },
     "alpha-nvim": {
       "rev": "764cb9e230ac64c22074085a89dfc2b59ef42ea0",
       "src": "https://github.com/goolord/alpha-nvim"
@@ -27,10 +23,6 @@
     "csvview.nvim": {
       "rev": "41b68cfa41ba587cce9dba48c047f4ca0befa02d",
       "src": "https://github.com/hat0uma/csvview.nvim"
-    },
-    "data-explorer.nvim": {
-      "rev": "cf5174f47dc1fe5dcc3725b2951d6b4221121f82",
-      "src": "https://github.com/Kyytox/data-explorer.nvim"
     },
     "diffview.nvim": {
       "rev": "4516612fe98ff56ae0415a259ff6361a89419b0a",
@@ -72,29 +64,9 @@
       "rev": "760d9701953ad2b0277fe9776ba99bb011ecac2b",
       "src": "https://github.com/nvim-neo-tree/neo-tree.nvim"
     },
-    "neotest": {
-      "rev": "27bf921498043f7ecd821d6db68d05de244bbd02",
-      "src": "https://github.com/nvim-neotest/neotest"
-    },
-    "neotest-java": {
-      "rev": "681523ebe875c7e3cc4826b719fb933ccf0a735d",
-      "src": "https://github.com/rcasia/neotest-java"
-    },
-    "neotest-vitest": {
-      "rev": "b0c265743c877058068dbc40d104ea5d40e6b257",
-      "src": "https://github.com/marilari88/neotest-vitest"
-    },
-    "neovim-project": {
-      "rev": "f4e9b3392dc46b6e615b629a40ea4fa47cc2a203",
-      "src": "https://github.com/coffebar/neovim-project"
-    },
     "nui.nvim": {
       "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
       "src": "https://github.com/MunifTanjim/nui.nvim"
-    },
-    "nvim-autopairs": {
-      "rev": "3172f40c16563db871a58f20d205c710ad782311",
-      "src": "https://github.com/windwp/nvim-autopairs"
     },
     "nvim-dap": {
       "rev": "844fb68fb8716fb85e68e133668f4f195ac7aa5f",
@@ -123,10 +95,6 @@
     "nvim-nio": {
       "rev": "edcc181a875301dd21840189aa2f2f9ad69fc172",
       "src": "https://github.com/nvim-neotest/nvim-nio"
-    },
-    "nvim-surround": {
-      "rev": "8b47db616ef658b8fc27e61db2896aa2f40134de",
-      "src": "https://github.com/kylechui/nvim-surround"
     },
     "nvim-treesitter": {
       "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
@@ -160,10 +128,6 @@
       "rev": "6f95d46ff1d128fd4e6ec77f660caec6ad40a122",
       "src": "https://github.com/hedyhli/outline.nvim"
     },
-    "pack-ui.nvim": {
-      "rev": "ba1684984424856a3df8dd62078915f2620b99da",
-      "src": "https://github.com/jtprogru/pack-ui.nvim"
-    },
     "plenary.nvim": {
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
@@ -187,10 +151,6 @@
     "todo-comments.nvim": {
       "rev": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668",
       "src": "https://github.com/folke/todo-comments.nvim"
-    },
-    "treesj": {
-      "rev": "9f349ba62c524f065d6f43254d731ddf8319b9bf",
-      "src": "https://github.com/Wansmer/treesj"
     },
     "undotree": {
       "rev": "6fa6b57cda8459e1e4b2ca34df702f55242f4e4d",

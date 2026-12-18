@@ -98,7 +98,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
             vim.api.nvim_create_autocmd("BufWritePre", {
                 buffer = ev.buf,
                 callback = function()
-                    local params = vim.lsp.util.make_range_params()
+                    local params = vim.lsp.util.make_range_params(0, client.offset_encoding)
                     params.context = { only = { "source.organizeImports" } }
                     local result = vim.lsp.buf_request_sync(0, "textDocument/codeAction", params, 1000)
                     for cid, res in pairs(result or {}) do

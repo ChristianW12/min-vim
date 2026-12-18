@@ -67,10 +67,6 @@ vim.pack.add({
     "https://github.com/rcarriga/nvim-dap-ui",
     "https://github.com/theHamsta/nvim-dap-virtual-text",
     "https://github.com/nvim-neotest/nvim-nio",
-    "https://github.com/nvim-neotest/neotest",
-    "https://github.com/antoinemadec/FixCursorHold.nvim",
-    "https://github.com/marilari88/neotest-vitest",
-    "https://github.com/rcasia/neotest-java",
     "https://github.com/lervag/vimtex",
     "https://github.com/mfussenegger/nvim-jdtls",
 
@@ -79,6 +75,12 @@ vim.pack.add({
     "https://github.com/navarasu/onedark.nvim",
     "https://github.com/mofiqul/vscode.nvim",
     "https://github.com/bluz71/vim-moonfly-colors",
+
+    -- disabled (config: backup/)
+    -- "https://github.com/nvim-neotest/neotest",
+    -- "https://github.com/antoinemadec/FixCursorHold.nvim",
+    -- "https://github.com/marilari88/neotest-vitest",
+    -- "https://github.com/rcasia/neotest-java",
 })
 
 require("config.options")

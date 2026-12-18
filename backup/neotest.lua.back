@@ -1,0 +1,29 @@
+-- Disabled testing setup (neotest). To re-enable:
+--   1. Move this file back to lua/config/plugins/neotest.lua
+--   2. Uncomment the neotest plugins in the "Deaktiviert" section of init.lua
+
+local neotest_initialized = false
+local function get_neotest()
+    local neotest = require("neotest")
+    if not neotest_initialized then
+        neotest.setup({
+            adapters = {
+                require("neotest-vitest"),
+                require("neotest-java"),
+            },
+        })
+        neotest_initialized = true
+    end
+    return neotest
+end
+
+vim.keymap.set("n", "<leader>tt", function()
+    get_neotest().run.run()
+end, { desc = "Test: Run nearest test" })
+vim.keymap.set("n", "<leader>tf", function()
+    get_neotest().run.run(vim.fn.expand("%"))
+end, { desc = "Test: Run file" })
+vim.keymap.set("n", "<leader>ts", function()
+    get_neotest().summary.toggle()
+    vim.notify("Test Summary: Toggled", vim.log.levels.INFO)
+end, { desc = "Test: Toggle summary" })
